@@ -4,4 +4,4 @@ Provides 480p and 720p upscaling with minimal blocking, thus improving latency o
 Fully supports PAL and NTSC.\
 \
 This was produced in a rush to prove a point so pardon the formatting.\
-Scene > Individual.\
+Scene > Individual.
